@@ -48,10 +48,11 @@ function generateResumeHTML(resume: Resume, photoUrl?: string | null): string {
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
   <style>
     @page { size: A4; margin: 12mm 14mm; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: "Hiragino Mincho ProN", "Yu Mincho", "MS Mincho", serif; font-size: 9pt; color: #000; line-height: 1.5; }
+    body { font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", "MS Mincho", serif; font-size: 9pt; color: #000; line-height: 1.5; }
     h1 { text-align: center; font-size: 17pt; font-weight: bold; margin-bottom: 4px; letter-spacing: 12px; }
     .date-line { text-align: right; font-size: 8.5pt; margin-bottom: 6px; }
     table { width: 100%; border-collapse: collapse; }
@@ -214,10 +215,11 @@ function generateCareerHTML(sheet: CareerSheet): string {
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
   <style>
     @page { size: A4; margin: 12mm 14mm; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: "Hiragino Mincho ProN", "Yu Mincho", "MS Mincho", serif; font-size: 9pt; color: #000; line-height: 1.6; }
+    body { font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", "MS Mincho", serif; font-size: 9pt; color: #000; line-height: 1.6; }
     h1 { text-align: center; font-size: 17pt; font-weight: bold; margin-bottom: 6px; letter-spacing: 10px; }
     .meta { text-align: right; margin-bottom: 12px; font-size: 9pt; }
     .meta .name { font-size: 11pt; font-weight: bold; }
